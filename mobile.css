@@ -1,0 +1,184 @@
+body {
+  font-size: 13px;
+}
+
+/* HERO Section */
+.crop-bottom {
+  height: 400px;
+  clip-path: inset(0 0 25% 0);
+}
+
+.centered {
+  font-size: 30px;
+  padding-bottom: 200px;
+}
+
+.centered-one {
+  font-size: 16px !important;
+}
+
+.navbar {
+  top: calc(400px * (1 - 0.25));
+}
+
+.nav-list {
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+}
+
+.nav-item {
+  border-bottom: 1px solid #ccc;
+}
+
+.nav-item:last-child {
+  border-bottom: none;
+}
+
+.id-name {
+  border-bottom: 1px solid #ccc;
+}
+
+.id-name-top {
+  font-size: 24px;
+}
+
+.id-name-bottom {
+  font-size: 13px !important;
+}
+
+/* 2 CỘT: Mục tiêu & Thông tin */
+.section-info-wrapper {
+  flex-direction: column;
+}
+
+.career-goal,
+.personal-info {
+  padding: 20px 10px;
+}
+
+.career-goal h2,
+.personal-info h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+/* 6 BOX */
+.sixbox {
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 10px;
+}
+
+.box {
+  flex: 0 0 100%; /* 1 cột trên mobile */
+  padding: 15px;
+}
+
+.box h3 {
+  font-size: 1.6rem;
+}
+
+.box h3 i {
+  font-size: 1.4rem;
+}
+
+/* Hobby Section */
+.hobby-list {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.hobby-item {
+  flex: 0 0 auto;
+}
+
+.hobby-icon {
+  width: 50px;
+  height: 50px;
+}
+
+.hobby-icon i {
+  font-size: 20px;
+}
+
+.hobby-item p {
+  font-size: 12px;
+}
+
+/* Skill Section */
+.skill-bar .bar {
+  width: 80px;
+}
+
+/* Awards Section */
+.award-grid {
+  grid-template-columns: 1fr; /* 1 cột trên mobile */
+}
+
+.award-item {
+  flex-direction: column;
+  padding: 10px;
+}
+
+.award-item img {
+  width: 100px;
+}
+
+.award-item h4 {
+  font-size: 16px;
+}
+
+.award-item p {
+  font-size: 13px;
+}
+
+/* Projects Section */
+.project-grid {
+  grid-template-columns: 1fr; /* 1 cột trên mobile */
+}
+
+.project-card {
+  padding-bottom: 10px;
+}
+
+.p-body {
+  padding: 10px;
+}
+
+.p-body h3 {
+  font-size: 18px;
+}
+
+.p-meta li {
+  font-size: 10px;
+  padding: 3px 6px;
+}
+
+.p-desc {
+  font-size: 13px;
+}
+
+.p-row {
+  grid-template-columns: 70px 1fr;
+}
+
+.p-row span {
+  font-size: 13px;
+}
+
+.p-row p {
+  font-size: 13px;
+}
+
+.footer-inner {
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+.footer-inner a {
+  font-size: 13px;
+}

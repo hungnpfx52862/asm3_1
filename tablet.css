@@ -1,0 +1,118 @@
+body {
+  font-size: 14px;
+}
+
+/* HERO Section */
+.crop-bottom {
+  height: 500px;
+  clip-path: inset(0 0 30% 0);
+}
+
+.centered {
+  font-size: 40px;
+  padding-bottom: 300px;
+}
+
+.centered-one {
+  font-size: 18px !important;
+}
+
+.navbar {
+  top: calc(500px * (1 - 0.3));
+}
+
+.nav-list {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 5px;
+  border-left: none;
+  border-right: none;
+}
+
+.nav-item {
+  flex: 1 1 auto;
+  border-right: none;
+  border-bottom: 1px solid #ccc;
+}
+
+.nav-item:last-child {
+  border-bottom: none;
+}
+
+.id-name {
+  flex: 1 1 100%;
+  border-right: none !important;
+  border-bottom: 1px solid #ccc;
+}
+
+.id-name-top {
+  font-size: 28px;
+}
+
+.id-name-bottom {
+  font-size: 14px !important;
+}
+
+/* 2 CỘT: Mục tiêu & Thông tin */
+.section-info-wrapper {
+  flex-direction: column;
+}
+
+.career-goal,
+.personal-info {
+  padding: 30px 15px;
+}
+
+.career-goal h2,
+.personal-info h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+/* 6 BOX */
+.sixbox {
+  gap: 30px;
+  padding: 0 15px;
+}
+
+.box {
+  flex: 0 0 45%; /* 2 cột trên tablet */
+  min-height: auto;
+}
+
+.box h3 {
+  font-size: 1.8rem;
+}
+
+.box h3 i {
+  font-size: 1.6rem;
+  padding-right: 0;
+  width: auto;
+}
+
+/* Awards Section */
+.award-grid {
+  grid-template-columns: 1fr; /* 1 cột trên tablet */
+}
+
+.award-item {
+  flex-direction: column;
+  text-align: center;
+}
+
+.award-item img {
+  width: 120px;
+  height: auto;
+}
+
+/* Projects Section */
+.project-grid {
+  grid-template-columns: repeat(2, 1fr); /* 2 cột trên tablet */
+}
+
+/* Footer */
+.footer-inner {
+  flex-direction: column;
+  gap: 15px;
+}
